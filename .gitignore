@@ -1,0 +1,26 @@
+# Unreal Engine
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+.vscode/
+.vs/
+
+# Build files
+*.VC.db
+*.VC.opendb
+*.sdf
+*.opensdf
+
+# Mac files
+.DS_Store
+
+# Logs
+*.log
+
+# Build outputs
+Build/
+
+# Temp files
+*.tmp
+*.temp
